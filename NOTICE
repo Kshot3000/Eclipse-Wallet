@@ -1,0 +1,21 @@
+Eclipse Wallet
+Copyright 2026 Kyle Cox (Kshot3000)
+
+This product includes third-party components that remain under their own
+licenses, preserved alongside the code:
+
+- extension/vendor/ed25519.js — noble-ed25519, MIT License,
+  Copyright (c) 2019 Paul Miller (see extension/vendor/ed25519.LICENSE)
+- extension/vendor/secp256k1.js — noble-secp256k1, MIT License,
+  Copyright (c) 2019 Paul Miller (see extension/vendor/secp256k1.LICENSE)
+- extension/vendor/hashes/ — noble-hashes, MIT License,
+  Copyright (c) 2022 Paul Miller (see extension/vendor/hashes/LICENSE)
+- extension/popup/js/vendor/qrcode.js and website/js/vendor/qrcode.js —
+  QR Code Generator for JavaScript, MIT License,
+  Copyright (c) 2009 Kazuhiko Arase (license header in each file)
+- tests/vectors/ — public specification test vectors and excerpts
+  (BIP-39/143/340, SLIP-0010, RFC 8032, CBOR Appendix A, BLAKE2b KAT),
+  under their respective original terms as noted in each file.
+
+The Apache License 2.0 in LICENSE applies to the Eclipse Wallet code
+itself, not to the components listed above.
